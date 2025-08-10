@@ -1,0 +1,3 @@
+RequirementID,Requirement,TestIDs
+REQ-IOT-01,Device shall publish telemetry every 10s,IOT-001; IOT-002
+REQ-WIFI-02,Device shall connect to 2.4 and 5 GHz,WIFI-001; WIFI-002

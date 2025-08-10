@@ -1,0 +1,6 @@
+ID,Title,Preconditions,Steps,Expected,Data,Status,Notes
+IOT-001,Device onboarding via app,Router online; test account,Open app > Add device > Follow prompts,Device appears online; telemetry starts,SSID=DEMO_WIFI,,
+IOT-002,Telemetry schema validation,Device online,Observe message in viewer,"Fields device, ts, value, battery present; units correct",topic=demo/device/data,,
+IOT-003,Network loss recovery,Device publishing,"Power off router 30s, then on",Reconnect < 10s; publish resumes,,,
+IOT-004,Low battery alert,Device supports battery,Simulate low battery in settings,Alert raised within 5s,,,
+IOT-005,Firmware version reported,Device online,Open about/status,Version string visible,,,

@@ -1,0 +1,3 @@
+RiskID,Description,Likelihood(1-5),Impact(1-5),Score(LxI),Mitigation
+R1,AP channel change breaks session,3,4,12,Retry logic; reconnect alarms
+R2,Telemetry schema change unnoticed,2,5,10,Schema checks in regression

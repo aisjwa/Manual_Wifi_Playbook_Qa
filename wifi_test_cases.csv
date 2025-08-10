@@ -1,0 +1,6 @@
+ID,Title,Preconditions,Steps,Expected,Data,Status,Notes
+WIFI-001,2.4 GHz association,Router broadcasting 2.4G,Connect to SSID DEMO_WIFI_24,IP assigned; internet reachable,,,
+WIFI-002,5 GHz association,Router broadcasting 5G,Connect to SSID DEMO_WIFI_5,IP assigned; internet reachable,,,
+WIFI-003,Roam between nodes (mesh),Mesh with 2 nodes,Walk from Node A to Node B while pinging 8.8.8.8,Handover < 1500 ms; no app crash,,,
+WIFI-004,Throughput spot check,Phone/laptop connected,Run speedtest/iperf,Down ≥ 30 Mbps (lab),,,
+WIFI-005,DFS channel switch resilience,DFS enabled,Force channel change if possible,Client reconnects automatically,,,
